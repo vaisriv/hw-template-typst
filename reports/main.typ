@@ -30,6 +30,8 @@
 // custom units
 #add-unit("decibelIsotropic", "dBi", "upright(\"dBi\")", space: true)
 #add-unit("decibelWatt", "dBW", "upright(\"dBW\")", space: true)
+#add-unit("bit", "b", "upright(\"bit\")", space: true)
+#add-unit("byte", "B", "upright(\"B\")", space: true)
 
 ////////////////////
 // Document Setup //
