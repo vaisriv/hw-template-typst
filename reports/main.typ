@@ -66,6 +66,7 @@
 // document settings
 #set text(font: "New Computer Modern", size: 10pt)
 #set enum(numbering: "a)")
+#show link: underline
 
 // problem headings
 #let probOld = prob
@@ -117,11 +118,11 @@
 
 #raw(read("../outputs/text/s02.txt"), block: true) <code:s02>
 
-See the #link("https://github.com/vaisriv/<HW_ASSIGNMENT>/blob/main/src/index.py#L1")[Python code] for this problem.
-
 #pagebreak(weak: true)
 
 == Code
+
+For the sake of brevity, only the code files that are key to the analysis are included below. However, in the spirit of completeness, the repository containing the complete data, source code, and report typsetting for this assignment can be found at #link("https://github.com/vaisriv/<HW_ASSIGNMENT>", "github:vaisriv/<HW_ASSIGNMENT>").
 
 #codly(header: [./src/index.py])
 #raw(read("../src/index.py"), block: true, lang: "python") <code:index.py>
