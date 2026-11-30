@@ -76,12 +76,21 @@
 // Problems and Solutions //
 ////////////////////////////
 
-#prob(title: [Parts #emph[(\# pts)]])[
-    + Instructions #emph[(\# pts)]
+#prob(title: [
+    Parts
+    #emph[(\# pts)]
+])[
+
+    +
+        Instructions
+        #emph[(\# pts)]
     <hwk:p01a>
 
-    + Instructions #emph[(\# pts)]
+    +
+        Instructions
+        #emph[(\# pts)]
     <hwk:p01b>
+
 ] <hwk:p01>
 
 + Answer
@@ -92,8 +101,13 @@
 
 #pagebreak(weak: true)
 
-#prob(title: [Code #emph[(\# pts)]])[
+#prob(title: [
+    Code
+    #emph[(\# pts)]
+])[
+
     Instructions
+
 ] <hwk:p02>
 
 #figure(
