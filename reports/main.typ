@@ -21,11 +21,18 @@
 #let vectorarrowupright(a) = va($upright(#a)$)
 #let vau = vectorarrowupright
 
-// automatically use square brackets for vectors and matricies
+// automatically use square brackets for vectors and matrices
 #set math.vec(delim: "[")
 #set math.mat(delim: "[")
 #let vecrowOld = vecrow
 #let vecrow = vecrowOld.with(delim: "[")
+
+// unit format
+#let unit = unit.with(per: "/")
+#let num = num.with(thousandsep: ",")
+#let qty = qty.with(per: "/", thousandsep: ",")
+#let numrange = numrange.with(delimiter: "\"to\"", thousandsep: ",")
+#let qtyrange = qtyrange.with(per: "/", delimiter: "\"to\"", thousandsep: ",")
 
 // custom units
 #add-unit("decibelIsotropic", "dBi", "upright(\"dBi\")", space: true)
