@@ -94,10 +94,18 @@
 
 ] <hwk:p01>
 
-+ Answer
++
+    Answer
+    $
+        "ans" = qty(42, "m") quad qed
+    $
 <hwk:s01a>
 
-+ Answer
++
+    Answer
+    $
+        y = sin(x) quad qed
+    $
 <hwk:s01b>
 
 #pagebreak(weak: true)
@@ -111,9 +119,13 @@
 
 ] <hwk:p02>
 
+Answer
+
+As shown in #link(<hwk:s01b>, "Problem 1, Part B"), $y = sin(x)$:
+
 #figure(
     image("../outputs/figures/s02.png", width: 65%),
-    caption: [Sine Wave on $x = [0 10]$],
+    caption: [Sine Wave for $x = [0, 10]$],
 ) <fig:s02>
 
 #raw(read("../outputs/text/s02.txt"), block: true) <code:s02>
